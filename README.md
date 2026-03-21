@@ -2,7 +2,7 @@
 
   # HalloTheEngineer
 
-  ### Hobby Java and Go Developer | Modder | Analysis Toolsmith
+  ### Hobby Java and Go Developer | Modder
   
   (☞ﾟヮﾟ)☞ *Based in Germany, I build tools that bridge the gap between data and gameplay.*
 
@@ -22,9 +22,9 @@
 
 ## About Me
 - **Hobbyist Developer**: I enjoy creating Minecraft mods and Beat Saber plugins.
-- **Data Enthusiast**: I build analysis tools like `playerAnalyzer` to understand game data better.
+- **Data Enthusiast**: I build analysis tools like `playerAnalyzer` (WIP) to understand game data better.
 - **Community-Driven**: Many of my projects start from community requests.
-- **Tech Stack**: Primarily Java and Go, with experience in C# and Web Technologies.
+- **Tech Stack**: Primarily Java and Go, with experience in C#, Web Technologies and minor languages like Python.
 
 ---
 
