@@ -1,66 +1,49 @@
 <div align="center">
 
-  # HalloTheEngineer
+# HalloTheEngineer
 
-  ### Hobby Java and Go Developer | Modder
-  
-  (☞ﾟヮﾟ)☞ *Based in Germany, I build tools that bridge the gap between data and gameplay.*
+**Java · Go · Rust** — mods for games, tooling for everything else.
 
-  <br/>
+I build small, sharp tools: Fabric mods, Beat Saber plugins, and services that move data
+between things that were never meant to talk. Based in Germany.
 
-  [![GitHub Stats](https://github-stats-extended.vercel.app/api?username=HalloTheEngineer&show_icons=true&include_all_commits=true&theme=catppuccin_mocha)](https://github-stats-extended.vercel.app/api?username=HalloTheEngineer&show_icons=true&include_all_commits=true&theme=catppuccin_mocha)
+[Modrinth](https://modrinth.com/user/HalloTheEngineer) &nbsp;·&nbsp;
+[GeoGuessr Toolkit](https://hallotheengineer.github.io/geoguessr-userscripts) &nbsp;·&nbsp;
+[Repositories](https://github.com/HalloTheEngineer?tab=repositories)
 
-  <br/>
-
-  [![Sponsors](https://img.shields.io/github/sponsors/HalloTheEngineer?style=for-the-badge&logo=github-sponsors&color=ea4aaa)](https://github.com/sponsors/HalloTheEngineer)
-  [![Followers](https://img.shields.io/github/followers/HalloTheEngineer?style=for-the-badge&logo=github&color=21262d)](https://github.com/HalloTheEngineer)
-  [![Modrinth](https://img.shields.io/modrinth/followers/MWCo0Vl4?style=for-the-badge&logo=modrinth&color=1bd964&label=Modrinth%20Followers)](https://modrinth.com/user/HalloTheEngineer)
-  
 </div>
 
----
+## Now
 
-## About Me
-- **Hobbyist Developer**: I enjoy creating Minecraft mods and Beat Saber plugins.
-- **Data Enthusiast**: I build analysis tools like `playerAnalyzer` (WIP) to understand game data better.
-- **Community-Driven**: Many of my projects start from community requests.
-- **Tech Stack**: Primarily Java and Go, with experience in C#, Web Technologies and minor languages like Python.
-
----
-
-## Tech Stack
-
-| Category | Technologies |
-| :--- | :--- |
-| **Backend & Systems** | ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white) ![C Sharp](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white) |
-| **Frontend & Scripts** | ![Svelte](https://img.shields.io/badge/Svelte-FF3E00?style=for-the-badge&logo=svelte&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white) |
-| **Game Modding** | ![Fabric](https://img.shields.io/badge/Minecraft_Fabric-342D2D?style=for-the-badge&logo=minecraft&logoColor=white) ![BeatSaber](https://img.shields.io/badge/Beat_Saber-FF0044?style=for-the-badge&logo=beatsaber&logoColor=white) |
-
----
-
-## Featured Projects
-
-### [playerAnalyzer](https://github.com/HalloTheEngineer/playerAnalyzer)
-> A high-performance tool written in **Go** for analyzing **Beat Leader** replays. Focused on uncovering player behavior patterns through data analysis.
-
-### [CudlzPack](https://github.com/HalloTheEngineer/CudlzPack)
-> A **Minecraft Fabric** mod adding custom challenges and features, developed to enhance the vanilla gameplay experience.
-
-### [F5Ranger](https://github.com/HalloTheEngineer/F5Ranger)
-> A utility mod for **Minecraft** that allows players to easily customize third-person camera distance for a tailored perspective.
-
----
-
-## GitHub Activities
+- **[AlpaCanvas](https://github.com/HalloTheEngineer/AlpaCanvas)** — a native Alpaca trading dashboard. Rust, GTK4, no webview, read-only by construction.
+- **[WhatMessage](https://github.com/HalloTheEngineer/WhatMessage)** — a Go service that relays WhatsApp messages into KDE desktop notifications.
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=HalloTheEngineer&theme=dark&background=0d1117&stroke=00e676&fire=00e676&ring=00e676&side_nums=ffffff&currStreakNum=ffffff&side_labels=ffffff&dates=ffffff" alt="GitHub Streak" />
+  <a href="https://github.com/HalloTheEngineer/AlpaCanvas">
+    <img src="https://raw.githubusercontent.com/HalloTheEngineer/AlpaCanvas/main/docs/screenshot.png" width="70%" alt="AlpaCanvas desktop shell with chart, watchlist and news view" />
+  </a>
 </div>
 
----
+## Featured
+
+| Project | What it is | Stack |
+| :--- | :--- | :--- |
+| **[F5 Ranger](https://modrinth.com/mod/f5-ranger)** | Third-person camera distance, tweaked per player. **5.2k downloads** across 16 releases. | Java · Fabric |
+| **[AlpaCanvas](https://github.com/HalloTheEngineer/AlpaCanvas)** | Trading dashboard with pure-Rust chart, indicator and sandboxed Pine-like script crates. | Rust · GTK4 |
+| **[WhatMessage](https://github.com/HalloTheEngineer/WhatMessage)** | WhatsApp companion device → systemd user service → D-Bus notifications, with inline replies. | Go |
+| **[DynamicJD](https://github.com/HalloTheEngineer/DynamicJD)** | Beat Saber plugin that derives jump distance from NJS, song speed and map type. | C# |
+| **[GeoGuessr Toolkit](https://hallotheengineer.github.io/geoguessr-userscripts)** | Userscripts for GeoGuessr, published with a live install site. | TypeScript |
+| **[ProximaLectio](https://github.com/HalloTheEngineer/ProximaLectio)** | Discord bot that watches WebUntis and pings when the timetable moves. | Go |
+
+## Toolbox
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
 <div align="center">
-  **Thanks for stopping by!**
-  <br />
-  ༼ つ ◕_◕ ༼ つ
+  <sub>Small tools, sharp edges. ༼ つ ◕_◕ ༽つ</sub>
 </div>
